@@ -566,7 +566,7 @@ tr.leadrow .pill.d-new { background: var(--white); border-color: var(--blue); }
 
 /* v3 round 24: menu footer; Plan your day */
 .side .brand { margin-top: 10px; }
-.side .me { border-top: 0; padding-top: 6px; }
+.side .me { border-top: 0; padding-top: 6px; margin-top: 0; }
 .sfoot { margin-top: auto; display: flex; flex-direction: column; gap: 2px; }
 .sfoot .sitem { padding: 7px 12px; }
 .prow { gap: 12px; }
